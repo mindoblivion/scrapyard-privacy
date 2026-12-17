@@ -65,8 +65,10 @@
   </div>
   <p>You can export a save file yourself from the pause menu, and import a save
   file you choose. Exported files go wherever you choose to put them; we never
-  see them. Android’s own device backup may include the app’s data if you have
-  backup turned on; that is governed by your Google account settings.</p>
+  see them. The app disables Android cloud backup and device-to-device
+  transfer for its private app data. Your saves therefore are not included in
+  Android backup or automatic device transfer. Keep an exported save file in
+  a location you control if you want a separate backup.</p>
 
   <h2>Network access</h2>
   <p>Gameplay and save management are designed to work offline, and the app does not upload gameplay saves to a developer server. The Google Play Billing Library does use network access to retrieve product details, query purchase ownership and acknowledge purchases for the optional Yard Owner Pass. The merged Android manifest therefore includes <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> permissions through that library. Billing communications are handled with Google Play under <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
